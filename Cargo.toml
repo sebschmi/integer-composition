@@ -1,0 +1,9 @@
+[package]
+name = "integer-composition"
+description = "Enumerate the compositions of an integer in Rust."
+repository = "https://github.com/sebschmi/integer-composition"
+license = "BSD-2-Clause"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
